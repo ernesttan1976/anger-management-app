@@ -1,0 +1,4 @@
+# Skip configuration for AngerManagementApp
+# This file configures the Swift to Kotlin transpilation process
+
+package: com.angermanagement.app
